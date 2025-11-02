@@ -1,0 +1,17 @@
+{
+    "app_name": "نظام إدارة الوارد والصادر",
+    "version": "1.0.0",
+    "database": {
+        "name": "incoming_outgoing.db",
+        "backup_dir": "backups"
+    },
+    "ui": {
+        "theme": "blue",
+        "language": "ar",
+        "font_family": "Arial"
+    },
+    "reports": {
+        "format": "pdf",
+        "auto_generate": true
+    }
+}
